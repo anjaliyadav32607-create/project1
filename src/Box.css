@@ -1,0 +1,35 @@
+.a{
+    background-color: aqua;
+    display: flex;
+    gap: 20px;
+    font-size:25px;
+}
+.b{
+    text-align: center;
+    margin-top: -22px;
+    }
+.aa{
+    background-color: chartreuse;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.bb{
+    background-color: cadetblue;
+    height: 100vh;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.cc{
+    background-color: rgb(0, 255, 213);
+    height: 100vh;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
